@@ -1,6 +1,6 @@
 # Spectr
 
-A SIEM simulation platform for training cybersecurity analysts. Spectyr generates realistic security logs, injects attack scenarios into normal network traffic, and drops you into a SOC-style interface where you detect, triage, and report threats.
+A SIEM simulation platform for training cybersecurity analysts. Spectr generates realistic security logs, injects attack scenarios into normal network traffic, and drops you into a SOC-style interface where you detect, triage, and report threats.
 
 ## Live Demo
 
